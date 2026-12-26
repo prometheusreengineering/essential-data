@@ -8,6 +8,7 @@
     <artifactId>minecraft-essential-data</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
+    <description>Records Essential's cosmetics session, and plays it back to test games.</description>
 
     <!-- The recorder needs lib/essential.jar: run scripts/fetch-essential.sh first. -->
     <modules>
