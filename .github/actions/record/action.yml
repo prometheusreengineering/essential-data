@@ -1,7 +1,7 @@
 name: Record a session
 description: >-
   Builds and tests the recorder and cm-replay against the latest Essential, then signs one game in with the test
-  account and leaves the recorded session at recording.jsonl. The recorder asks for every ID in cosmetics.json, as it is
+  account and leaves the recorded session at published.jsonl. The recorder asks for every ID in cosmetics.json, as it is
   in the workspace. Shared by record.yml and check-ids.yml, so both record the same way.
 
 inputs:
@@ -53,4 +53,4 @@ runs:
       run: |
         # Undoes the profile edit above, so the workspace holds only the recording and what was checked out.
         git checkout -q -- verity-record.json
-        cp record-report/targets/*/attachments/recording.jsonl recording.jsonl
+        cp record-report/targets/*/attachments/published.jsonl published.jsonl

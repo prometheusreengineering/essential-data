@@ -10,5 +10,6 @@ lib/
 # Verity reports
 verity-report/
 record-report/
+published.jsonl
 recording.jsonl
 __pycache__/

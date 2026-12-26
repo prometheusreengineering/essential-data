@@ -21,7 +21,7 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.CountDownLatch;
 
 /**
- * {@code java -jar cm-replay.jar <recording.jsonl> [--port 47801] [--join-port 47802] [--unanswered <file>]}
+ * {@code java -jar cm-replay.jar <published.jsonl> [--port 47801] [--join-port 47802] [--unanswered <file>]}
  *
  * <p>Serves the recording on {@code ws://127.0.0.1:<port>/} and Mojang's join endpoint (and discovery document) on
  * {@code http://127.0.0.1:<join-port>}, both on loopback only, until killed. See the essential repo's verity.json for
@@ -107,7 +107,7 @@ public final class Main {
             }
         }
         if (recording == null) {
-            System.err.println("usage: cm-replay <recording.jsonl> [--port N] [--join-port N] [--unanswered FILE]");
+            System.err.println("usage: cm-replay <published.jsonl> [--port N] [--join-port N] [--unanswered FILE]");
             System.exit(2);
         }
         Session session = Session.load(recording);

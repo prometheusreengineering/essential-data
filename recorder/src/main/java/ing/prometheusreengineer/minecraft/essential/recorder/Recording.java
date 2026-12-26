@@ -30,7 +30,7 @@ import java.util.stream.Stream;
  */
 final class Recording {
     /** The attachment name; the record workflow looks for it in the report. */
-    static final String FILE = "recording.jsonl";
+    static final String FILE = "published.jsonl";
     /** Packet names (relative to {@code gg.essential.connectionmanager.common.packet}) kept in the recording. */
     private static final String[] KEEP_PREFIXES = {"cosmetic.", "wardrobe.", "features.ServerDisabledFeaturesPacket",
             "currency.", "coins.ServerCoinBundleOptionsPacket", "coins.ClientCoinBundleOptionsPacket"};

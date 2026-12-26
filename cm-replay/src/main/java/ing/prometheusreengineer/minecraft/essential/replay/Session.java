@@ -22,7 +22,7 @@ import java.util.Set;
 import java.util.TreeMap;
 
 /**
- * A recorded session (the recorder's {@code recording.jsonl}: Essential's own packet log, filtered and neutralized by
+ * A recorded session (the recorder's {@code published.jsonl}: Essential's own packet log, filtered and neutralized by
  * {@code recorder/Recording}), split into what the server sent on its own and what it sent in answer to a request.
  */
 final class Session {

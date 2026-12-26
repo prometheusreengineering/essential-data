@@ -23,7 +23,7 @@ for where to find them on your computer.
 redistributed), then `mvn -B package` builds and tests both modules (it needs JDK 25):
 - `recorder`: a Fabric mod that runs next to plain Essential in the recording game. It asks Essential for every ID in
   `cosmetics.json`, as the patch does, and attaches Essential's own packet log, filtered and neutralized, as
-  `recording.jsonl`.
+  `published.jsonl`.
 - `cm-replay`: Essential's connection manager on `ws://127.0.0.1:47801`, answered from a recording, and Mojang's join
   endpoint and discovery document (`/discovery`, for Minecraft 26.3+) on `http://127.0.0.1:47802`.
 
