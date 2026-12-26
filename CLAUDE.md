@@ -1,7 +1,9 @@
 # CLAUDE.md
 
 Recorder and replay fixture for the Prometheus Essential patch (`prometheusreengineering/minecraft-essential`). Read
-`README.md` and `CONTRIBUTING.md` first.
+`README.md` and `CONTRIBUTING.md` first. Every patch's data repository follows the same model
+([.github](https://github.com/prometheusreengineering/.github)'s GUIDELINES.md, "Recorded sessions"); the shared steps
+are its `recording.py`: change them there.
 
 - **Recording runs on main only.**
   - `record.yml` has no `pull_request` trigger, and its environment (`verity-account`) only deploys main.
