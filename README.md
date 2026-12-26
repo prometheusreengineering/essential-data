@@ -11,7 +11,7 @@ by a job that runs several times a day.
   for those ids, so cosmetics keep working after they leave the store. The job adds each new id it sees, and never
   removes one.
 - **The `snapshot` branch**: a test fixture for the patch's CI. It holds:
-  - `recording.jsonl`: one recorded Essential session, cosmetics side only;
+  - `published.jsonl`: one recorded Essential session, cosmetics side only;
   - `cm-replay.jar`, which serves the recording to test clients on loopback;
   - `manifest.json`: when it was recorded, the Essential version, the run.
 
@@ -86,8 +86,8 @@ scripts/fetch-essential.sh               # lib/essential.jar (needs jq)
 mvn -B package
 java -jar verity-cli.jar account login   # once, with the account to record with
 java -jar verity-cli.jar run verity-record.json
-python3 scripts/check_recording.py verity-report/targets/1.20.1-fabric/attachments/recording.jsonl
-java -jar cm-replay/target/cm-replay.jar verity-report/targets/1.20.1-fabric/attachments/recording.jsonl
+python3 scripts/check_recording.py verity-report/targets/1.20.1-fabric/attachments/published.jsonl
+java -jar cm-replay/target/cm-replay.jar verity-report/targets/1.20.1-fabric/attachments/published.jsonl
 ```
 
 `cm-replay` listens on `ws://127.0.0.1:47801` (Essential's connection manager) and `http://127.0.0.1:47802` (Mojang's

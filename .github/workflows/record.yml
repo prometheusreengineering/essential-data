@@ -57,7 +57,7 @@ jobs:
         with:
           token: ${{ secrets.VERITY_MSA_REFRESH_TOKEN }}
       - name: Check the recording
-        run: python3 scripts/check_recording.py recording.jsonl
+        run: python3 scripts/check_recording.py published.jsonl
       - name: Add new cosmetics to cosmetics.json
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -65,7 +65,7 @@ jobs:
           # On top of main as it is now (a commit may have landed during the run).
           git fetch -q origin main
           git checkout -q -B main origin/main
-          new="$(python3 scripts/harvest.py recording.jsonl cosmetics.json)"
+          new="$(python3 scripts/harvest.py published.jsonl cosmetics.json)"
           if [ -z "$new" ]; then echo "No new cosmetics."; exit 0; fi
           echo "$new"
           { echo "### New cosmetics"; echo '```'; echo "$new"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
@@ -79,9 +79,11 @@ jobs:
           ESSENTIAL_VERSION: ${{ steps.record.outputs.essential-version }}
         run: |
           dir="$(mktemp -d)"
-          cp recording.jsonl cm-replay/target/cm-replay.jar "$dir"/
+          cp published.jsonl cm-replay/target/cm-replay.jar "$dir"/
+          # Its old name too, until every reader uses the new one.
+          cp published.jsonl "$dir/recording.jsonl"
           jq -n --arg at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" --arg run "$RUN_URL" --arg essential "$ESSENTIAL_VERSION" \
-            --arg commit "$(git rev-parse HEAD)" --argjson protocol "$(head -1 recording.jsonl | jq .version)" \
+            --arg commit "$(git rev-parse HEAD)" --argjson protocol "$(head -1 published.jsonl | jq .version)" \
             '{recordedAt: $at, essential: $essential, protocol: $protocol, run: $run, dataCommit: $commit}' > "$dir/manifest.json"
           cat "$dir/manifest.json"
           python3 -I "$PROMETHEUS_CI/recording.py" publish "$dir"

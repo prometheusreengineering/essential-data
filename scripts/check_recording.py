@@ -1,6 +1,6 @@
 """Checks a recording before it's published.
 
-usage: python3 scripts/check_recording.py recording.jsonl
+usage: python3 scripts/check_recording.py published.jsonl
 
 It must be something cm-replay can serve: an OPEN line, the store's cosmetics, and the reply to the recorder's
 request. It must hold nothing about the account: no chat, social or profile packets (the recorder's allowlist), no

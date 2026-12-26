@@ -3,7 +3,7 @@
 usage:
   python3 scripts/pr_ids.py new cosmetics.json PR_LIST   prints "ids=..." (the IDs PR_LIST adds) for $GITHUB_OUTPUT
   python3 scripts/pr_ids.py merge cosmetics.json         adds the IDs in $IDS, for the recorder to ask for
-  python3 scripts/pr_ids.py known recording.jsonl        prints "unknown=N"; fails unless Essential sent every ID in $IDS
+  python3 scripts/pr_ids.py known published.jsonl        prints "unknown=N"; fails unless Essential sent every ID in $IDS
 
 PR_LIST is the pull request's cosmetics.json: untrusted. It must be the list harvest.py writes (sorted, unique, valid
 IDs, the same formatting), and only IDs that pass the same filter as the patch's (EssentialCosmeticsManager

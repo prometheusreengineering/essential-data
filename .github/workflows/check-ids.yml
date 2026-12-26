@@ -109,7 +109,7 @@ jobs:
           jvm-args: '["-Drecorder.requestedRatio=0"]'
       - name: Check that Essential knows them
         id: known
-        run: python3 -I scripts/pr_ids.py known recording.jsonl | tee -a "$GITHUB_OUTPUT"
+        run: python3 -I scripts/pr_ids.py known published.jsonl | tee -a "$GITHUB_OUTPUT"
 
   report:
     name: Report

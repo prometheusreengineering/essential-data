@@ -1,6 +1,6 @@
 """Adds every cosmetic id in a recording to cosmetics.json.
 
-usage: python3 scripts/harvest.py recording.jsonl cosmetics.json
+usage: python3 scripts/harvest.py published.jsonl cosmetics.json
 
 The recording holds the store's cosmetics (pushed on connect) and the ones the recorder asked for. Ids already in
 the list stay, even once the store drops them: keeping retired cosmetics requestable is what the list is for. The
