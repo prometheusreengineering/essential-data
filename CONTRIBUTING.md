@@ -3,7 +3,7 @@
 Want help contributing? Join the [Discord](https://discord.gg/BFDWmPfmXg)!
 
 This repository records the test account's Essential session for the
-[Essential patch](https://github.com/prometheusreengineering/minecraft-essential)'s CI, and keeps the list of cosmetic
+[Essential patch](https://github.com/prometheusreengineering/essential)'s CI, and keeps the list of cosmetic
 IDs the patch asks for. Problems with the patch itself go to its repository.
 
 Please use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) in your pull request titles.
@@ -12,7 +12,7 @@ Please use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/
 
 IDs of cosmetics Essential no longer sells go in `cosmetics.json`: see the README's
 [Contributing cosmetic IDs](README.md#contributing-cosmetic-ids), and the patch's
-[CONTRIBUTING.md](https://github.com/prometheusreengineering/minecraft-essential/blob/main/CONTRIBUTING.md#cosmetic-contributions)
+[CONTRIBUTING.md](https://github.com/prometheusreengineering/essential/blob/main/CONTRIBUTING.md#cosmetic-contributions)
 for where to find them on your computer.
 
 ## Code Contributions

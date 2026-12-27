@@ -1,10 +1,10 @@
-# minecraft-essential-data
+# essential-data
 
-Data for [Prometheus' Essential patch](https://github.com/prometheusreengineering/minecraft-essential), kept up to date
+Data for [Prometheus' Essential patch](https://github.com/prometheusreengineering/essential), kept up to date
 by a job that runs several times a day.
 
-[![Record](https://img.shields.io/github/actions/workflow/status/prometheusreengineering/minecraft-essential-data/record.yml?branch=main&style=for-the-badge&label=Record)](https://github.com/prometheusreengineering/minecraft-essential-data/actions/workflows/record.yml)
-[![Build](https://img.shields.io/github/actions/workflow/status/prometheusreengineering/minecraft-essential-data/build.yml?branch=main&style=for-the-badge&label=Build)](https://github.com/prometheusreengineering/minecraft-essential-data/actions/workflows/build.yml)
+[![Record](https://img.shields.io/github/actions/workflow/status/prometheusreengineering/essential-data/record.yml?branch=main&style=for-the-badge&label=Record)](https://github.com/prometheusreengineering/essential-data/actions/workflows/record.yml)
+[![Build](https://img.shields.io/github/actions/workflow/status/prometheusreengineering/essential-data/build.yml?branch=main&style=for-the-badge&label=Build)](https://github.com/prometheusreengineering/essential-data/actions/workflows/build.yml)
 [![Discord](https://img.shields.io/discord/1197794960985043034?style=for-the-badge&label=Discord&color=rgb(88%2C%20101%2C%20242)%20)](https://discord.gg/BFDWmPfmXg)
 
 - **[`cosmetics.json`](cosmetics.json)**: every Essential cosmetic id seen so far. The patch downloads it at startup and asks Essential
@@ -55,7 +55,7 @@ The job only sees what Essential's store shows now. Cosmetics that left the stor
 someone who still has their IDs. An ID is upper-case letters, digits and underscores, like `TOP_HAT`.
 
 - Open a pull request adding them to `cosmetics.json`, with a title starting with `cosmetics:`; or
-- [open an issue](https://github.com/prometheusreengineering/minecraft-essential-data/issues/new?template=cosmetic_ids.yml) with the IDs.
+- [open an issue](https://github.com/prometheusreengineering/essential-data/issues/new?template=cosmetic_ids.yml) with the IDs.
   `cosmetic-ids.yml` turns it into a pull request (`scripts/issue_ids.py` keeps only valid IDs), which a maintainer
   reviews and merges.
 
@@ -64,7 +64,7 @@ someone who still has their IDs. An ID is upper-case letters, digits and undersc
 It also rejects a list that isn't sorted and formatted like `harvest.py` writes it. It runs by itself on pull requests
 from issues; for any other, a maintainer starts it with `gh workflow run check-ids.yml -f pr=NUMBER`.
 
-The patch's [CONTRIBUTING.md](https://github.com/prometheusreengineering/minecraft-essential/blob/main/CONTRIBUTING.md#cosmetic-contributions)
+The patch's [CONTRIBUTING.md](https://github.com/prometheusreengineering/essential/blob/main/CONTRIBUTING.md#cosmetic-contributions)
 says where to find IDs on your computer. Once an ID is here, every player gets it at their next startup.
 
 ## The token
