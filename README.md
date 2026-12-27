@@ -3,9 +3,9 @@
 Data for [Prometheus' Essential patch](https://github.com/prometheusreengineering/minecraft-essential), kept up to date
 by a job that runs several times a day.
 
-[![Record](https://raw.githubusercontent.com/prometheusreengineering/.github/badges/minecraft-essential-data/record.svg)](https://github.com/prometheusreengineering/minecraft-essential-data/actions/workflows/record.yml)
-[![Build](https://raw.githubusercontent.com/prometheusreengineering/.github/badges/minecraft-essential-data/build.svg)](https://github.com/prometheusreengineering/minecraft-essential-data/actions/workflows/build.yml)
-[![Discord](https://raw.githubusercontent.com/prometheusreengineering/.github/badges/discord.svg)](https://discord.gg/BFDWmPfmXg)
+[![Record](https://img.shields.io/github/actions/workflow/status/prometheusreengineering/minecraft-essential-data/record.yml?branch=main&style=for-the-badge&label=Record)](https://github.com/prometheusreengineering/minecraft-essential-data/actions/workflows/record.yml)
+[![Build](https://img.shields.io/github/actions/workflow/status/prometheusreengineering/minecraft-essential-data/build.yml?branch=main&style=for-the-badge&label=Build)](https://github.com/prometheusreengineering/minecraft-essential-data/actions/workflows/build.yml)
+[![Discord](https://img.shields.io/discord/1197794960985043034?style=for-the-badge&label=Discord&color=rgb(88%2C%20101%2C%20242)%20)](https://discord.gg/BFDWmPfmXg)
 
 - **[`cosmetics.json`](cosmetics.json)**: every Essential cosmetic id seen so far. The patch downloads it at startup and asks Essential
   for those ids, so cosmetics keep working after they leave the store. The job adds each new id it sees, and never
