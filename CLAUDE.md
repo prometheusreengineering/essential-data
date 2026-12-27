@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Recorder and replay fixture for the Prometheus Essential patch (`prometheusreengineering/minecraft-essential`). Read
+Recorder and replay fixture for the Prometheus Essential patch (`prometheusreengineering/essential`). Read
 `README.md` and `CONTRIBUTING.md` first. Every patch's data repository follows the same model
 ([.github](https://github.com/prometheusreengineering/.github)'s GUIDELINES.md, "Recorded sessions"); the shared steps
 are its `recording.py`: change them there.

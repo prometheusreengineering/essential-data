@@ -16,5 +16,5 @@ version. Recording with the account only runs in CI after the merge. -->
 - [ ] New code has unit tests; a change to what's recorded is covered in `RecordingTest` and `check_recording.py`.
 - [ ] New Essential members the recorder uses are in `EssentialTargetsTest`.
 - [ ] No recording, token or account data is committed.
-- [ ] I followed the [AI policy](https://github.com/prometheusreengineering/minecraft-essential-data/blob/main/CONTRIBUTING.md#ai): I wrote or understand every line, and I'm the one discussing
+- [ ] I followed the [AI policy](https://github.com/prometheusreengineering/essential-data/blob/main/CONTRIBUTING.md#ai): I wrote or understand every line, and I'm the one discussing
       this PR.

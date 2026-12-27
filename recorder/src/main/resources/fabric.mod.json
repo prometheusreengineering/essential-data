@@ -7,7 +7,7 @@
     "description": "CI only: records plain Essential's cosmetics session for cm-replay. Does nothing unless Verity launched the game.",
     "license": "AGPL-3.0-or-later",
     "contact": {
-        "sources": "https://github.com/prometheusreengineering/minecraft-essential-data"
+        "sources": "https://github.com/prometheusreengineering/essential-data"
     },
     "entrypoints": {
         "preLaunch": [

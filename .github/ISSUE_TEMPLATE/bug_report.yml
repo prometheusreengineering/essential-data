@@ -7,7 +7,7 @@ body:
       value: |
         Thanks for reporting! This repository records the test session, replays it to the Essential patch's CI and
         keeps the cosmetic ID list. Problems with the patch in your game go to
-        [minecraft-essential](https://github.com/prometheusreengineering/minecraft-essential/issues/new/choose); IDs to
+        [essential](https://github.com/prometheusreengineering/essential/issues/new/choose); IDs to
         add go in the "Missing legacy cosmetic" form. Never attach a raw recording from your own account.
   - type: dropdown
     id: part

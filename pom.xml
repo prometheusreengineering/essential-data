@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>ing.prometheusreengineer.minecraft</groupId>
-    <artifactId>minecraft-essential-data</artifactId>
+    <artifactId>essential-data</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
     <description>Records Essential's cosmetics session, and plays it back to test games.</description>
