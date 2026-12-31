@@ -48,6 +48,8 @@ runs:
       with:
         profile: verity-record.json
         report-dir: record-report
+        # The game's logs name the account, and anyone can download this repository's artifacts.
+        upload-report: "false"
     - name: Take the recording
       shell: bash
       run: |
