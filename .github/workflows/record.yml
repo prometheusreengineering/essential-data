@@ -12,7 +12,9 @@ name: Record
 
 on:
   schedule:
-    - cron: "23 */6 * * *"
+    # Each data repository has its own minute, 12 apart (labyclient 5, lunar 17, essential 29, dawn 41, polyplus 53):
+    # they share the account, and Mojang limits how often it can join.
+    - cron: "29 */6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
